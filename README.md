@@ -4,7 +4,7 @@ A Perplexity-shaped answer engine built on [S17Code](https://github.com/deephaza
 
 This is the Session 17 assignment submission: a product built on the harness (Part 1), plus one real bug found, fixed, and tested in each of the two repos the harness is made of (Part 2).
 
-- **Demo video (unlisted):** `TODO — paste YouTube link here`
+- **Demo video (unlisted):** https://youtu.be/PlVNkLKVKdE
 - **Product PR:** https://github.com/deephazar-eva-ai/S17Code/pull/new/feat/answers-engine
 - **Bug PR — S17Code:** https://github.com/deephazar-eva-ai/S17Code/pull/new/fix/protected-paths-env-example
 - **Bug PR — glc_v5:** https://github.com/deephazar-eva-ai/glc_v5/pull/new/fix/case-sensitive-email-pairing
